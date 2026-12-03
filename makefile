@@ -35,7 +35,7 @@ MODULE_DIRECTORY_NAME := $(shell { pwd | rev | cut -d"/" -f 1 | rev ; } 2>/dev/n
 TERRATEST_FILES:=$(wildcard tests/*_test.go)
 
 # Submodules to test (directories containing .tf files, excluding special dirs)
-MODULES := auto-trader aws-admin-global infra-data infra-ecs-cluster infra-fleet-service infra-networking
+MODULES := aws-admin-global infra-data infra-ecs-cluster infra-fleet-service infra-networking
 
 # Empty variables primarily used to allow users to pass in their own options.
 CHECKOV_OPTS:=
